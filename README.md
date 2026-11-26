@@ -13,6 +13,7 @@ Plain HTML, CSS and JavaScript with no build step. GitHub Pages serves the `main
 |---|---|
 | `index.html`, `tr/index.html` | Studio page, English and Turkish |
 | `privacy/index.html`, `tr/gizlilik/index.html` | Privacy policy, English and Turkish |
+| `app-ads.txt` | Authorises Google AdMob to sell ad space in our apps; ad networks read it from the site root |
 | `assets/css/site.css` | All styles |
 | `assets/js/site.js` | The jelly wordmark and the policy's table of contents |
 | `assets/fonts/` | Unbounded and Newsreader, served from the site (SIL Open Font License, see `licenses/`) |
