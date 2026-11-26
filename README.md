@@ -1,9 +1,10 @@
 # alsekastudio.github.io
 
-The Alseka Studio website: a studio page and the privacy policy shared by all of our games.
+The Alseka Studio website: a studio page, and the privacy policy and terms of use shared by all of our games.
 
 - Live site: https://alsekastudio.github.io/
 - Privacy policy: https://alsekastudio.github.io/privacy/ (English) and https://alsekastudio.github.io/tr/gizlilik/ (Turkish)
+- Terms of use: https://alsekastudio.github.io/terms/ (English) and https://alsekastudio.github.io/tr/kosullar/ (Turkish)
 
 Plain HTML, CSS and JavaScript with no build step. GitHub Pages serves the `main` branch as it is.
 
@@ -13,6 +14,7 @@ Plain HTML, CSS and JavaScript with no build step. GitHub Pages serves the `main
 |---|---|
 | `index.html`, `tr/index.html` | Studio page, English and Turkish |
 | `privacy/index.html`, `tr/gizlilik/index.html` | Privacy policy, English and Turkish |
+| `terms/index.html`, `tr/kosullar/index.html` | Terms of use, English and Turkish |
 | `app-ads.txt` | Authorises Google AdMob to sell ad space in our apps; ad networks read it from the site root |
 | `assets/css/site.css` | All styles |
 | `assets/js/site.js` | The jelly wordmark and the policy's table of contents |
