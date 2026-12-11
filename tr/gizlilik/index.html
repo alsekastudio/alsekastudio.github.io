@@ -55,8 +55,8 @@
       <span class="label rise">Yasal — tüm Alseka Studio oyunları için geçerlidir</span>
       <h1 class="long rise d1"><span>Gizlilik</span><span>Politikası</span></h1>
       <dl class="doc-meta rise d2">
-        <div><dt>Yürürlük</dt><dd>10 Aralık 2026</dd></div>
-        <div><dt>Sürüm</dt><dd>1.20</dd></div>
+        <div><dt>Yürürlük</dt><dd>11 Aralık 2026</dd></div>
+        <div><dt>Sürüm</dt><dd>1.21</dd></div>
         <div><dt>Kapsam</dt><dd>Tüm oyunlarımız ve bu site</dd></div>
       </dl>
     </div>
@@ -73,7 +73,7 @@
         <li><a href="#cihazda"><b>04</b>Cihazınızda kalanlar</a></li>
         <li><a href="#reklam"><b>05</b>Reklamlar</a></li>
         <li><a href="#satin-alma"><b>06</b>Satın almalar</a></li>
-        <li><a href="#tani"><b>07</b>Tanılama verileri</a></li>
+        <li><a href="#tani"><b>07</b>Tanılama ve oyun istatistikleri</a></li>
         <li><a href="#cocuklar"><b>08</b>Çocuklar</a></li>
         <li><a href="#oyunlar"><b>09</b>Oyun oyun</a></li>
         <li><a href="#dayanak"><b>10</b>Hukuki dayanaklar</a></li>
@@ -94,6 +94,7 @@
           <li>İlerlemeniz ve ayarlarınız <strong>cihazınıza</strong> kaydedilir. Bunları alan bir sunucumuz yoktur.</li>
           <li>Ücretsiz oyunlar <strong>Google AdMob reklamları</strong> gösterir. Google'ın yazılımı bunun için cihazınızın reklam kimliğini ve IP adresinizi kullanır. Yasanın rıza aradığı yerlerde oyun önce sorar.</li>
           <li>Satın almaları <strong>uygulama mağazası</strong> yürütür. Kart bilgilerinizi hiçbir zaman görmeyiz.</li>
+          <li><a href="#oyunlar">Oyun oyun</a> bölümünde belirtilen oyunlar, oyuncuların nerede takıldığını görebilmemiz için Google Analytics for Firebase'e <strong>oyun istatistikleri</strong> gönderir: hangi bölümlerin başlatıldığı, kazanıldığı ya da yarıda bırakıldığı gibi. Bunlarda ad ya da reklam kimliği yoktur.</li>
           <li>Reklam kimliğinizi sıfırlayabilir, reklam rızanızı değiştirebilir ya da bir oyunun verilerini istediğiniz an silebilirsiniz; bize de her zaman yazabilirsiniz.</li>
         </ul>
       </section>
@@ -127,7 +128,7 @@
           <li>Ad, e-posta adresi, telefon numarası ya da posta adresi istenmez.</li>
           <li>Kişilerinize, fotoğraflarınıza, dosyalarınıza, kameranıza ya da mikrofonunuza erişilmez.</li>
           <li>Kesin konumunuz alınmaz.</li>
-          <li>Kendimize ait bir analiz ya da oyuncu profilleme yazılımı yoktur.</li>
+          <li>Oyuncu profillemesi yapılmaz. Analiz yalnızca <a href="#oyunlar">Oyun oyun</a> bölümünde adı geçen oyunlarda vardır ve yalnızca oyun istatistiklerinden oluşur; ayrıntılar <a href="#tani">Tanılama ve oyun istatistikleri</a> bölümündedir.</li>
           <li>Oyununuzun bağlandığı bir sunucumuz yoktur. Skorlarınız, ilerlemeniz ya da oyun geçmişiniz bize ulaşmaz.</li>
         </ul>
       </section>
@@ -171,8 +172,10 @@
       </section>
 
       <section id="tani" aria-labelledby="tani-baslik">
-        <h2 id="tani-baslik"><span class="num"><i class="cube c-lime" aria-hidden="true"></i>07</span>Tanılama verileri</h2>
-        <p>Oyunlarımıza kendi analiz ya da çökme raporlama yazılımımızı koymuyoruz. Uygulama mağazaları geliştiricilere özet istatistikler sunar: yükleme sayıları, puanlar ve cihazında tanılama verilerini geliştiricilerle paylaşmayı kabul etmiş kişilerden gelen çökme raporları gibi. Bu raporlar bize kim olduğunuzu söylemez.</p>
+        <h2 id="tani-baslik"><span class="num"><i class="cube c-lime" aria-hidden="true"></i>07</span>Tanılama ve oyun istatistikleri</h2>
+        <p>Uygulama mağazaları geliştiricilere özet istatistikler sunar: yükleme sayıları, puanlar ve cihazında tanılama verilerini geliştiricilerle paylaşmayı kabul etmiş kişilerden gelen çökme raporları gibi. Bu raporlar bize kim olduğunuzu söylemez.</p>
+        <p>Oyunlarımızın çoğu bunun dışında hiçbir şey göndermez. <a href="#oyunlar">Oyun oyun</a> bölümünde <em>Google Analytics for Firebase</em> yazan bir oyun, oyuncuların nerede bıraktığını görüp o kısımları iyileştirebilmemiz için Google'a oyun istatistikleri de gönderir. Bunlar şu tür olaylardır: bir bölüm başlatıldı, kazanıldı, kaybedildi ya da yarıda bırakıldı (bölüm numarası, yıldız, hamle ve süreyle); rehberin bir sayfası gösterildi; mağaza ya da diğer oyunlarımızın listesi açıldı; ödüllü bir reklam izlendi. Firebase bunlarla birlikte her kurulum için oluşturduğu bir uygulama örneği kimliğini, cihaz modelini, işletim sistemi sürümünü, uygulama sürümünü, dili ve Google'ın IP adresinden çıkardığı yaklaşık ülke ya da bölgeyi kaydeder.</p>
+        <p>Bu istatistiklerde ad, iletişim bilgisi ya da reklam kimliği yoktur: oyun Firebase'de reklam kimliğini kapatır; istatistikler AdMob'a bağlanmaz, reklam ya da kişiselleştirme için kullanılmaz. Biz bunları Firebase konsolunda yalnızca toplamlar ve grafikler olarak görürüz. Google bunları, Google Analytics for Firebase koşulları altında hizmet sağlayıcımız olarak işler. Oyunun depolama alanını temizlemek ya da oyunu kaldırmak, sonraki kuruluma yeni bir uygulama örneği kimliği verir ve önceki istatistiklerle bağı koparır.</p>
       </section>
 
       <section id="cocuklar" aria-labelledby="cocuklar-baslik">
@@ -411,10 +414,10 @@
           <dl class="facts">
             <div><dt>Platform</dt><dd>Android, Google Play üzerinden</dd></div>
             <div><dt>Hesap</dt><dd>Yok</dd></div>
-            <div><dt>Cihazda saklanan</dt><dd>İlerleme ve yıldızlar, kazanılan her bölümde çaldığın akorlar (parça senin armoninle yeniden dinlenebilsin diye), Nota ve güçlendirici bakiyeleri, kalpler ve dolma süreleri, ayarlar ve dil, günlük hediye durumu, reklam sıklığı sayaçları, satın alma kayıtları</dd></div>
-            <div><dt>Reklamlar</dt><dd>Google AdMob: banner, tam ekran ve isteğe bağlı ödüllü reklamlar. Reklam içeriği Genel (G) derecesiyle sınırlıdır.</dd></div>
+            <div><dt>Cihazda saklanan</dt><dd>İlerleme ve yıldızlar, kazanılan her bölümde çaldığın akorlar (parça senin armoninle yeniden dinlenebilsin diye), Nota ve güçlendirici bakiyeleri, kalpler ve dolma süreleri, ayarlar ve dil, günlük hediye durumu, ödüllü reklam sayaçları, Google Play değerlendirme isteğinin en son ne zaman sunulduğu, satın alma kayıtları</dd></div>
+            <div><dt>Reklamlar</dt><dd>Google AdMob: bir banner ve yalnızca sen seçtiğinde oynayan isteğe bağlı ödüllü reklamlar. Seviyeler arasında tam ekran reklam yoktur. Reklam içeriği Genel (G) derecesiyle sınırlıdır.</dd></div>
             <div><dt>Satın almalar</dt><dd>Google Play Faturalandırma: Reklamları Kaldır, başlangıç paketi, paketler ve Nota paketleri</dd></div>
-            <div><dt>Analiz</dt><dd>Yok</dd></div>
+            <div><dt>Analiz</dt><dd>Google Analytics for Firebase: oyun istatistikleri (başlatılan, kazanılan, kaybedilen ya da yarıda bırakılan bölümler; rehber sayfaları; mağaza, Diğer oyunlar ve ödüllü reklam kullanımı; ulaşılan en yüksek seviye), uygulama örneği kimliği, cihaz modeli, sistem ve uygulama sürümü, dil ve yaklaşık ülkeyle birlikte. Reklam kimliği yoktur; reklam için kullanılmaz. Bkz. <a href="#tani">Tanılama ve oyun istatistikleri</a>.</dd></div>
             <div><dt>İzinler</dt><dd>İnternet ve ağ durumu: reklamları ve satın almaları yüklemek için; titreşim: dokunma geri bildirimi için; Google Play faturalandırma: satın almalar için; reklam kimliği ve temel telefon durumu (mobil ağ türü gibi hassas olmayan bilgiler): AdMob tarafından kullanılır; uyanık tutma ve ön plan hizmeti: Google kütüphanelerinin içindeki arka plan işi bileşeni tarafından bildirilir. Bunların hiçbiri izin penceresi göstermez; oyun kişilerinize, dosyalarınıza, kameranıza, mikrofonunuza veya konumunuza erişim istemez.</dd></div>
             <div><dt>Hedef kitle</dt><dd>Genel. Çocuklara yönelik değildir.</dd></div>
           </dl>
@@ -585,7 +588,7 @@
         <ul>
           <li><strong>Açık rızanız:</strong> kişiselleştirilmiş reklamlar ve rızanın gerekli olduğu yerlerde reklam tanımlayıcısının cihazınızda saklanması ya da okunması için. Rızanızı dilediğiniz zaman geri alabilirsiniz.</li>
           <li><strong>Sözleşmenin ifası:</strong> satın aldığınız şeyi size teslim etmek için.</li>
-          <li><strong>Meşru menfaat:</strong> rızanın gerekmediği yerlerde ücretsiz oyunları kişiselleştirilmemiş reklamlarla finanse etmek, reklam sahteciliğini önlemek, oyunların çalışmasını sağlamak ve mesajlarınızı yanıtlamak için.</li>
+          <li><strong>Meşru menfaat:</strong> rızanın gerekmediği yerlerde ücretsiz oyunları kişiselleştirilmemiş reklamlarla finanse etmek, reklam sahteciliğini önlemek, oyunların çalışmasını sağlamak, oyun istatistikleriyle oyuncuların nerede takıldığını görüp oyunları iyileştirmek ve mesajlarınızı yanıtlamak için.</li>
           <li><strong>Hukuki yükümlülük:</strong> mağaza ödemelerine ilişkin muhasebe kayıtlarını tutmak gibi. Bu kayıtlar oyuncuları tanımlamaz.</li>
         </ul>
       </section>
@@ -594,7 +597,7 @@
         <h2 id="haklar-baslik"><span class="num"><i class="cube c-lime" aria-hidden="true"></i>11</span>Seçenekleriniz ve haklarınız</h2>
         <h3>Hemen yapabilecekleriniz</h3>
         <ul>
-          <li><strong>Bir oyunun verilerini silmek:</strong> cihaz ayarlarından oyunun depolama alanını temizleyin ya da oyunu kaldırın.</li>
+          <li><strong>Bir oyunun verilerini silmek:</strong> cihaz ayarlarından oyunun depolama alanını temizleyin ya da oyunu kaldırın. Bu, oyuna oyun istatistikleri için yeni bir uygulama örneği kimliği de verir.</li>
           <li><strong>Reklam rızanızı değiştirmek:</strong> sunulduğu yerlerde oyunun ayarlarındaki <em>Reklam Gizlilik Tercihleri</em>'ni açın.</li>
           <li><strong>Reklam kimliğinizi sıfırlamak ya da silmek:</strong> <a href="#reklam">Reklamlar</a> bölümünde anlatıldığı gibi cihaz ayarlarınızı kullanın.</li>
           <li><strong>Google'ın elindekileri yönetmek:</strong> Google Hesabınızdaki <a href="https://myadcenter.google.com/?hl=tr" rel="noopener noreferrer">Reklam Merkezim</a>'i kullanın.</li>
@@ -606,7 +609,7 @@
 
         <h3>Kaliforniya ve diğer ABD eyaletleri</h3>
         <p>Kişisel bilgileri para karşılığında satmıyoruz. Bir reklam hizmeti aracılığıyla kişiselleştirilmiş reklam gösterilmesi, bazı eyalet yasalarında “paylaşım” ya da “hedefli reklamcılık” sayılabilir. Sunulduğu yerlerde oyundaki <em>Reklam Gizlilik Tercihleri</em>'ni kullanarak ya da cihaz ayarlarınızdan reklam kimliğinizi silerek bunun dışında kalabilirsiniz. Haklarınızı kullandığınız için size farklı davranmayız.</p>
-        <p>Bu yasaların kullandığı terimlerle, söz konusu kategoriler şunlardır: tanımlayıcılar (reklam kimliği ve IP adresi), uygulama etkinliği (reklamlarla etkileşimler), IP adresinden türetilen yaklaşık konum ve yalnızca cihazınızda tutulan satın alma kayıtları. Bunlar <a href="#reklam">Reklamlar</a> ve <a href="#satin-alma">Satın almalar</a> bölümlerinde anlatıldığı şekilde kullanılır. Oyunlarımız hassas kişisel bilgi içermez; 16 yaşın altındaki herhangi birinin kişisel bilgilerini sattığımıza ya da paylaştığımıza dair bilgimiz yoktur.</p>
+        <p>Bu yasaların kullandığı terimlerle, söz konusu kategoriler şunlardır: tanımlayıcılar (reklam kimliği ve IP adresi), uygulama etkinliği (reklamlarla etkileşimler ve bunu kullanan oyunlarda oyun istatistikleri), IP adresinden türetilen yaklaşık konum ve yalnızca cihazınızda tutulan satın alma kayıtları. Bunlar <a href="#reklam">Reklamlar</a>, <a href="#satin-alma">Satın almalar</a> ve <a href="#tani">Tanılama ve oyun istatistikleri</a> bölümlerinde anlatıldığı şekilde kullanılır. Oyunlarımız hassas kişisel bilgi içermez; 16 yaşın altındaki herhangi birinin kişisel bilgilerini sattığımıza ya da paylaştığımıza dair bilgimiz yoktur.</p>
 
         <h3>Otomatik kararlar ve izleme sinyalleri</h3>
         <p>Hakkınızda hukuki ya da benzer ölçüde önemli sonuç doğuran, otomatik yollarla alınmış kararlar vermeyiz. Sizi başka uygulamalar ya da siteler arasında kendimiz izlemeyiz; bu nedenle “Do Not Track” ya da Global Privacy Control sinyalinin bizde kapatacağı bir şey yoktur. Reklam tercihleri yukarıdaki denetimlerle yapılır.</p>
@@ -614,8 +617,8 @@
 
       <section id="saklama" aria-labelledby="saklama-baslik">
         <h2 id="saklama-baslik"><span class="num"><i class="cube c-sky" aria-hidden="true"></i>12</span>Aktarım, saklama, güvenlik</h2>
-        <p><strong>Aktarım.</strong> Google, reklam ve satın alma verilerini Amerika Birleşik Devletleri dahil dünyanın çeşitli yerlerindeki sunucularda işler. Google bu aktarımlar için AB–ABD Veri Gizliliği Çerçevesi ve standart sözleşme maddeleri gibi tanınmış güvencelere dayanır.</p>
-        <p><strong>Saklama.</strong> Sunucularda oyuncu verisi tutmuyoruz. Oyun verileri, siz silene kadar cihazınızda kalır. Bize e-posta yazarsanız yazışmayı talebiniz çözülene kadar ve sonrasında en fazla 12 ay saklar, ardından sileriz. Google, işlediği veriler için saklama sürelerini kendisi belirler.</p>
+        <p><strong>Aktarım.</strong> Google, reklam, analiz ve satın alma verilerini Amerika Birleşik Devletleri dahil dünyanın çeşitli yerlerindeki sunucularda işler. Google bu aktarımlar için AB–ABD Veri Gizliliği Çerçevesi ve standart sözleşme maddeleri gibi tanınmış güvencelere dayanır.</p>
+        <p><strong>Saklama.</strong> Sunucularda oyuncu verisi tutmuyoruz. Oyun verileri, siz silene kadar cihazınızda kalır. Bize e-posta yazarsanız yazışmayı talebiniz çözülene kadar ve sonrasında en fazla 12 ay saklar, ardından sileriz. Oyun istatistikleri Google Analytics'te 14 ay saklanır, sonra silinir. Google, işlediği diğer veriler için saklama sürelerini kendisi belirler.</p>
         <p><strong>Güvenlik.</strong> En güvenilir koruma, veriyi hiç tutmamaktır; yaklaşımımız da budur. Oyunlarımızın kullandığı hizmetler şifreli bağlantılar üzerinden iletişim kurar. Yine de hiçbir cihaz, ağ ya da hizmet kusursuz biçimde güvenli değildir ve mutlak güvenliği garanti edemeyiz. Cihazınızı kilitli ve güncel tutmak, yalnızca sizin yapabileceğiniz kısımdır.</p>
 
         <h3>Verilerinizi silmek</h3>

@@ -54,8 +54,8 @@
       <span class="label rise">Legal — applies to every Alseka Studio game</span>
       <h1 class="rise d1"><span>Privacy</span><span>Policy</span></h1>
       <dl class="doc-meta rise d2">
-        <div><dt>Effective</dt><dd>10 December 2026</dd></div>
-        <div><dt>Version</dt><dd>1.20</dd></div>
+        <div><dt>Effective</dt><dd>11 December 2026</dd></div>
+        <div><dt>Version</dt><dd>1.21</dd></div>
         <div><dt>Covers</dt><dd>All our games and this website</dd></div>
       </dl>
     </div>
@@ -72,7 +72,7 @@
         <li><a href="#on-device"><b>04</b>What stays on your device</a></li>
         <li><a href="#ads"><b>05</b>Advertising</a></li>
         <li><a href="#purchases"><b>06</b>Purchases</a></li>
-        <li><a href="#diagnostics"><b>07</b>Diagnostics</a></li>
+        <li><a href="#diagnostics"><b>07</b>Diagnostics and gameplay statistics</a></li>
         <li><a href="#children"><b>08</b>Children</a></li>
         <li><a href="#games"><b>09</b>Game by game</a></li>
         <li><a href="#bases"><b>10</b>Legal grounds</a></li>
@@ -93,6 +93,7 @@
           <li>Your progress and settings are saved <strong>on your device</strong>. We run no servers that receive them.</li>
           <li>Free games show <strong>ads from Google AdMob</strong>. Google's software uses your device's advertising ID and IP address to do that. Where the law requires consent, the game asks first.</li>
           <li>Purchases are handled by <strong>the app store</strong>. We never see your card details.</li>
+          <li>Games that say so in <a href="#games">Game by game</a> send <strong>gameplay statistics</strong> to Google Analytics for Firebase, such as which levels are started, won or left, so we can see where players get stuck. They carry no name and no advertising ID.</li>
           <li>You can reset your advertising ID, change your ad consent, or erase a game's data at any time, and you can always write to us.</li>
         </ul>
       </section>
@@ -126,7 +127,7 @@
           <li>No name, email address, phone number or postal address.</li>
           <li>No contacts, photos, files, camera or microphone access.</li>
           <li>No precise location.</li>
-          <li>No analytics or player-profiling software of our own.</li>
+          <li>No player profiling. Analytics only in the games whose entry in <a href="#games">Game by game</a> names it, and then only gameplay statistics, as described under <a href="#diagnostics">Diagnostics and gameplay statistics</a>.</li>
           <li>No servers of ours that your game talks to. We do not receive your scores, progress or play history.</li>
         </ul>
       </section>
@@ -170,8 +171,10 @@
       </section>
 
       <section id="diagnostics" aria-labelledby="diagnostics-title">
-        <h2 id="diagnostics-title"><span class="num"><i class="cube c-lime" aria-hidden="true"></i>07</span>Diagnostics</h2>
-        <p>We do not put our own analytics or crash-reporting software in our games. The app stores give developers summary statistics, such as install counts, ratings, and crash reports from people who have agreed on their device to share diagnostics with developers. These reports do not tell us who you are.</p>
+        <h2 id="diagnostics-title"><span class="num"><i class="cube c-lime" aria-hidden="true"></i>07</span>Diagnostics and gameplay statistics</h2>
+        <p>The app stores give developers summary statistics, such as install counts, ratings, and crash reports from people who have agreed on their device to share diagnostics with developers. These reports do not tell us who you are.</p>
+        <p>Most of our games send nothing else. A game whose entry in <a href="#games">Game by game</a> lists <em>Google Analytics for Firebase</em> also sends gameplay statistics to Google, so that we can see where players stop and make those parts better. These are events such as: a level was started, won, lost or left (with the level number, stars, moves and time); a page of the guide was shown; the shop or the list of our other games was opened; a reward ad was watched. With them, Firebase records an app instance ID that it creates for each installation, the device model, the operating system version, the app version, the language and the approximate country or region, which Google derives from the IP address.</p>
+        <p>These statistics carry no name, no contact details and no advertising ID: the game turns off the advertising ID in Firebase, and the statistics are not linked to AdMob or used for advertising or personalisation. We see them only as totals and charts in the Firebase console. Google processes them as our service provider under the Google Analytics for Firebase terms. Clearing the game's storage or uninstalling it gives the next installation a new app instance ID, which ends the link to earlier statistics.</p>
       </section>
 
       <section id="children" aria-labelledby="children-title">
@@ -410,10 +413,10 @@
           <dl class="facts">
             <div><dt>Platform</dt><dd>Android, through Google Play</dd></div>
             <div><dt>Account</dt><dd>None</dd></div>
-            <div><dt>Saved on device</dt><dd>Progress and stars, the chords you played in each won level (so the piece can be heard again in your harmony), Notes and booster balances, hearts and their refill times, settings and language, daily gift state, ad frequency counters, purchase records</dd></div>
-            <div><dt>Ads</dt><dd>Google AdMob: banner, full-screen and optional reward ads. Ad content is limited to the General (G) rating.</dd></div>
+            <div><dt>Saved on device</dt><dd>Progress and stars, the chords you played in each won level (so the piece can be heard again in your harmony), Notes and booster balances, hearts and their refill times, settings and language, daily gift state, reward-ad counters, when Google Play's rating prompt was last offered, purchase records</dd></div>
+            <div><dt>Ads</dt><dd>Google AdMob: a banner and optional reward ads that play only when you choose one. No full-screen ads between levels. Ad content is limited to the General (G) rating.</dd></div>
             <div><dt>Purchases</dt><dd>Google Play Billing: Remove Ads, a starter pack, bundles and Notes packs</dd></div>
-            <div><dt>Analytics</dt><dd>None</dd></div>
+            <div><dt>Analytics</dt><dd>Google Analytics for Firebase: gameplay statistics (levels started, won, lost or left; guide pages; shop, More Games and reward-ad use; the highest level reached), with an app instance ID, device model, system and app version, language and approximate country. No advertising ID; not used for ads. See <a href="#diagnostics">Diagnostics and gameplay statistics</a>.</dd></div>
             <div><dt>Permissions</dt><dd>Internet and network state, to load ads and purchases; vibration, for touch feedback; Google Play billing, for purchases; advertising ID and basic phone state (non-sensitive details such as the type of mobile network), used by AdMob; wake lock and foreground service, declared by a background-work component inside Google's libraries. None of these shows a permission prompt, and the game asks for no access to your contacts, files, camera, microphone or location.</dd></div>
             <div><dt>Audience</dt><dd>General. Not directed at children.</dd></div>
           </dl>
@@ -584,7 +587,7 @@
         <ul>
           <li><strong>Your consent</strong>, for personalised advertising and for storing or reading the advertising identifier on your device where consent is required. You can withdraw it at any time.</li>
           <li><strong>Performance of a contract</strong>, to deliver what you buy.</li>
-          <li><strong>Legitimate interests</strong>, to fund free games with non-personalised ads where consent is not required, to prevent ad fraud, to keep the games working, and to answer your messages.</li>
+          <li><strong>Legitimate interests</strong>, to fund free games with non-personalised ads where consent is not required, to prevent ad fraud, to keep the games working, to see through gameplay statistics where players get stuck so we can improve the games, and to answer your messages.</li>
           <li><strong>Legal obligations</strong>, such as keeping accounting records of store payouts. These do not identify players.</li>
         </ul>
       </section>
@@ -593,7 +596,7 @@
         <h2 id="rights-title"><span class="num"><i class="cube c-lime" aria-hidden="true"></i>11</span>Your choices and rights</h2>
         <h3>Things you can do right now</h3>
         <ul>
-          <li><strong>Erase a game's data:</strong> clear the game's storage in your device settings, or uninstall it.</li>
+          <li><strong>Erase a game's data:</strong> clear the game's storage in your device settings, or uninstall it. This also gives the game a new app instance ID for gameplay statistics.</li>
           <li><strong>Change your ad consent:</strong> open <em>Ad Privacy Choices</em> in the game's settings where it is offered.</li>
           <li><strong>Reset or delete your advertising ID</strong> in your device settings, as described under <a href="#ads">Advertising</a>.</li>
           <li><strong>Manage what Google holds</strong> in your Google Account, under <a href="https://myadcenter.google.com/" rel="noopener noreferrer">My Ad Center</a>.</li>
@@ -605,7 +608,7 @@
 
         <h3>California and other US states</h3>
         <p>We do not sell personal information for money. Showing personalised ads through an advertising service can count as “sharing” or “targeted advertising” under some state laws. You can opt out by using <em>Ad Privacy Choices</em> in the game where it is offered, or by deleting your advertising ID in your device settings. We do not treat you differently for using your rights.</p>
-        <p>In the terms those laws use, the categories involved are identifiers (advertising ID and IP address), app activity (interactions with ads), approximate location derived from the IP address and, on your device only, purchase records. They are used as described under <a href="#ads">Advertising</a> and <a href="#purchases">Purchases</a>. Our games involve no sensitive personal information, and we have no actual knowledge of selling or sharing the personal information of anyone under 16.</p>
+        <p>In the terms those laws use, the categories involved are identifiers (advertising ID and IP address), app activity (interactions with ads and, in games that use it, gameplay statistics), approximate location derived from the IP address and, on your device only, purchase records. They are used as described under <a href="#ads">Advertising</a>, <a href="#purchases">Purchases</a> and <a href="#diagnostics">Diagnostics and gameplay statistics</a>. Our games involve no sensitive personal information, and we have no actual knowledge of selling or sharing the personal information of anyone under 16.</p>
 
         <h3>Automated decisions and tracking signals</h3>
         <p>We make no decisions about you by automated means that have legal or similarly significant effects. We do not track you across other apps or websites ourselves, so there is nothing of ours for a “Do Not Track” or Global Privacy Control signal to switch off; advertising choices are made through the controls above.</p>
@@ -613,8 +616,8 @@
 
       <section id="keeping" aria-labelledby="keeping-title">
         <h2 id="keeping-title"><span class="num"><i class="cube c-sky" aria-hidden="true"></i>12</span>Transfers, retention, security</h2>
-        <p><strong>Transfers.</strong> Google processes advertising and purchase data on servers around the world, including in the United States. Google relies on recognised safeguards for these transfers, such as the EU–US Data Privacy Framework and standard contractual clauses.</p>
-        <p><strong>Retention.</strong> We keep no player data on servers. Game data stays on your device until you delete it. If you email us, we keep the correspondence for as long as it takes to resolve your request and for up to 12 months afterwards, then delete it. Google sets its own retention periods for the data it processes.</p>
+        <p><strong>Transfers.</strong> Google processes advertising, analytics and purchase data on servers around the world, including in the United States. Google relies on recognised safeguards for these transfers, such as the EU–US Data Privacy Framework and standard contractual clauses.</p>
+        <p><strong>Retention.</strong> We keep no player data on servers. Game data stays on your device until you delete it. If you email us, we keep the correspondence for as long as it takes to resolve your request and for up to 12 months afterwards, then delete it. Gameplay statistics are kept in Google Analytics for 14 months and then deleted. Google sets its own retention periods for the other data it processes.</p>
         <p><strong>Security.</strong> The most reliable protection is not holding data in the first place, and that is our approach. The services our games use communicate over encrypted connections. No device, network or service is perfectly secure, however, and we cannot guarantee absolute security. Keeping your device locked and up to date is the part only you can do.</p>
 
         <h3>Deleting your data</h3>
